@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Girlfriend's Day</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=DM+Sans:wght@400;500&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Floating ambient petals/hearts layer for finale -->
+  <div id="confetti-layer" aria-hidden="true"></div>
+
+  <main class="stage">
+    <!-- Outer burgundy ribbon & heart patterned frame -->
+    <div class="card-frame">
+      <!-- Inner cream rounded card -->
+      <div class="card-surface">
+        <!-- Subtle watermark bow background -->
+        <div class="watermark-bg" aria-hidden="true"></div>
+
+        <!-- ==================== PAGE 1: ENVELOPE COVER ==================== -->
+        <section class="page page--active" id="page-1" data-page="1" aria-label="Envelope Cover">
+          <!-- Decorative corner cherries -->
+          <div class="cherry cherry--top-right" aria-hidden="true">
+            <svg viewBox="0 0 120 120" class="cherry-svg">
+              <use href="#cherry-bow-motif" />
+            </svg>
+          </div>
+          <div class="cherry cherry--bottom-left" aria-hidden="true">
+            <svg viewBox="0 0 120 120" class="cherry-svg cherry-svg--flipped">
+              <use href="#cherry-bow-motif" />
+            </svg>
+          </div>
+
+          <header class="cover-header">
+            <h1 class="cover-title">Dear Joba...</Joba>
+            </h1>
+          </header>
+
+          <div class="envelope-wrapper">
+            <button type="button" class="envelope" id="open-envelope-btn" aria-label="Tap to open love letter envelope">
+              <!-- Envelope base -->
+              <div class="envelope-back"></div>
+
+              <!-- Peeking letter sheet inside -->
+              <div class="envelope-letter-peek" aria-hidden="true">
+                <span class="peek-line peek-line--title">Dear Love,</span>
+                <span class="peek-line"></span>
+                <span class="peek-line peek-line--short"></span>
+              </div>
+
+              <!-- Bottom & side folds -->
+              <div class="envelope-folds" aria-hidden="true"></div>
+
+              <!-- Scalloped embossed top flap -->
+              <div class="envelope-flap" aria-hidden="true">
+                <svg viewBox="0 0 460 190" class="flap-svg" preserveAspectRatio="none">
+                  <defs>
+                    <linearGradient id="flapGrad" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#ede4d3" />
+                      <stop offset="65%" stop-color="#e5dac5" />
+                      <stop offset="100%" stop-color="#d9ccb4" />
+                    </linearGradient>
+                    <filter id="flapShadow" x="-10%" y="-10%" width="120%" height="130%">
+                      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#5c4738" flood-opacity="0.22" />
+                    </filter>
+                  </defs>
+                  <!-- Scalloped flap silhouette -->
+                  <path d="M 0,0 L 460,0 L 460,26
+                       Q 445,48 424,42 Q 408,68 386,62 Q 368,88 345,84
+                       Q 328,112 304,108 Q 288,136 264,134
+                       Q 248,162 230,164 Q 212,162 196,134
+                       Q 172,136 156,108 Q 132,112 115,84
+                       Q 92,88 74,62 Q 52,68 36,42 Q 15,48 0,26 Z" fill="url(#flapGrad)" filter="url(#flapShadow)" />
+                  <!-- Embossed floral filigree border along flap -->
+                  <g fill="none" stroke="#c8b99e" stroke-width="1.6" stroke-linecap="round" opacity="0.85">
+                    <path
+                      d="M 16,20 C 35,34 55,22 70,45 C 88,65 110,55 128,80 C 148,104 172,96 192,122 C 208,140 220,148 230,148 C 240,148 252,140 268,122 C 288,96 312,104 332,80 C 350,55 372,65 390,45 C 405,22 425,34 444,20" />
+                    <path d="M 48,26 Q 60,12 72,28 Q 58,36 48,26 Z" fill="#dfd2bc" stroke="#c5b599" stroke-width="1" />
+                    <path d="M 412,26 Q 400,12 388,28 Q 402,36 412,26 Z" fill="#dfd2bc" stroke="#c5b599"
+                      stroke-width="1" />
+                    <path d="M 96,54 Q 108,38 118,56 Q 104,64 96,54 Z" fill="#dfd2bc" stroke="#c5b599"
+                      stroke-width="1" />
+                    <path d="M 364,54 Q 352,38 342,56 Q 356,64 364,54 Z" fill="#dfd2bc" stroke="#c5b599"
+                      stroke-width="1" />
+                    <path d="M 148,88 Q 162,74 170,94 Q 154,100 148,88 Z" fill="#dfd2bc" stroke="#c5b599"
+                      stroke-width="1" />
+                    <path d="M 312,88 Q 298,74 290,94 Q 306,100 312,88 Z" fill="#dfd2bc" stroke="#c5b599"
+                      stroke-width="1" />
+                    <circle cx="80" cy="40" r="3" fill="#cfc0a5" />
+                    <circle cx="380" cy="40" r="3" fill="#cfc0a5" />
+                    <circle cx="132" cy="74" r="3.5" fill="#cfc0a5" />
+                    <circle cx="328" cy="74" r="3.5" fill="#cfc0a5" />
+                    <circle cx="184" cy="112" r="3" fill="#cfc0a5" />
+                    <circle cx="276" cy="112" r="3" fill="#cfc0a5" />
+                  </g>
+                </svg>
+                <span class="tap-label">Tap to open</span>
+              </div>
+
+              <!-- Heart wax seal with crescent moon -->
+              <div class="wax-seal" aria-hidden="true">
+                <svg viewBox="0 0 100 96" class="wax-seal-svg">
+                  <defs>
+                    <radialGradient id="waxOuter" cx="40%" cy="35%" r="65%">
+                      <stop offset="0%" stop-color="#ebb4bc" />
+                      <stop offset="55%" stop-color="#d88f9a" />
+                      <stop offset="100%" stop-color="#b46b77" />
+                    </radialGradient>
+                    <linearGradient id="waxInner" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#c97e89" />
+                      <stop offset="100%" stop-color="#e7a6b0" />
+                    </linearGradient>
+                    <linearGradient id="moonGold" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0%" stop-color="#fff4e0" />
+                      <stop offset="50%" stop-color="#f1d3b3" />
+                      <stop offset="100%" stop-color="#c99c72" />
+                    </linearGradient>
+                  </defs>
+                  <!-- Outer organic wax heart rim -->
+                  <path
+                    d="M50,88 C47,88 11,64 7,36 C4,17 18,5 34,7 C43,8 48,14 50,19 C52,14 57,8 66,7 C82,5 96,17 93,36 C89,64 53,88 50,88 Z"
+                    fill="url(#waxOuter)" stroke="#a45d68" stroke-width="1.2" />
+                  <!-- Inner recessed heart bevel -->
+                  <path
+                    d="M50,79 C46,79 18,59 15,36 C13,22 23,13 35,15 C42,16 47,21 50,26 C53,21 58,16 65,15 C77,13 87,22 85,36 C82,59 54,79 50,79 Z"
+                    fill="url(#waxInner)" stroke="#f5c9cf" stroke-width="1.2" opacity="0.9" />
+                  <!-- Crescent moon stamp -->
+                  <path d="M55,31 A14,14 0 1,0 55,57 A11,11 0 1,1 55,31 Z" fill="url(#moonGold)" />
+                  <!-- Tiny star accent -->
+                  <circle cx="58" cy="40" r="1.4" fill="#fff4e0" opacity="0.9" />
+                </svg>
+              </div>
+            </button>
+          </div>
+
+          <footer class="cover-footer">
+            <p class="footer-credit">SEALED WITH LOVE</p>
+          </footer>
+        </section>
+
+        <!-- ==================== PAGE 2: LOVE LETTER ==================== -->
+        <section class="page" id="page-2" data-page="2" aria-label="Love Letter" hidden>
+          <div class="letter-layout">
+            <!-- Left Side: Personal Photo -->
+            <div class="letter-art-panel">
+              <img
+                src="assets/love-photo.jpg"
+                alt="Portrait holding a book in a pastel pink outfit"
+                class="letter-photo"
+              />
+            </div>
+
+            <!-- Right Side: Letter Content -->
+            <div class="letter-content-panel">
+              <div class="cherry cherry--letter-top" aria-hidden="true">
+                <svg viewBox="0 0 120 120" class="cherry-svg">
+                  <use href="#cherry-bow-motif" />
+                </svg>
+              </div>
+
+              <div class="letter-body-wrap">
+                <h2 class="letter-salutation">Dear Love,</h2>
+                <div class="letter-paragraphs">
+                  <p>
+                    If I could write everything you mean to me, this page would never end. So instead, I'll tell you
+                    this:
+                  </p>
+                  <p>
+                    Thank you for being my safe place, my biggest smile, and my favorite person to spend every ordinary
+                    day with.
+                  </p>
+                  <p>I love you so much.</p>
+                  <p>
+                    You deserve to feel loved today and every day after.
+                  </p>
+                </div>
+              </div>
+
+              <div class="cherry cherry--letter-bottom" aria-hidden="true">
+                <svg viewBox="0 0 120 120" class="cherry-svg cherry-svg--tilted">
+                  <use href="#cherry-bow-motif" />
+                </svg>
+              </div>
+
+              <div class="page-nav page-nav--letter">
+                <button type="button" class="nav-btn nav-btn--ghost" data-go="1">Back</button>
+                <button type="button" class="nav-btn" data-go="3">Next</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== PAGE 3: KEEPSAKE GALLERY ==================== -->
+        <section class="page" id="page-3" data-page="3" aria-label="Keepsake Gallery" hidden>
+          <header class="gallery-header">
+            <h2 class="gallery-script-title">You're too divine to be mine</h2>
+          </header>
+
+          <div class="gallery-spread">
+            <!-- Left Frame (01) -->
+            <figure class="keepsake-item keepsake-item--side">
+              <figcaption class="keepsake-number">01</figcaption>
+              <div class="keepsake-frame">
+                <img
+                  src="assets/gallery-1.jpg"
+                  alt="Portrait in pastel pink saree"
+                  class="keepsake-photo keepsake-photo--1"
+                />
+              </div>
+            </figure>
+
+            <!-- Center Prominent Frame -->
+            <figure class="keepsake-item keepsake-item--center">
+              <div class="keepsake-badge keepsake-badge--top">My Sweetheart</div>
+              <div class="keepsake-frame keepsake-frame--featured">
+                <img
+                  src="assets/gallery-2.jpg"
+                  alt="Smiling portrait in yellow saree"
+                  class="keepsake-photo keepsake-photo--2"
+                />
+              </div>
+              <div class="keepsake-badge keepsake-badge--bottom">Love's gallery</div>
+            </figure>
+
+            <!-- Right Frame (10) -->
+            <figure class="keepsake-item keepsake-item--side">
+              <figcaption class="keepsake-number keepsake-number--right">10</figcaption>
+              <div class="keepsake-frame">
+                <img
+                  src="assets/gallery-3.jpg"
+                  alt="Close-up portrait in embroidered white top"
+                  class="keepsake-photo keepsake-photo--3"
+                />
+              </div>
+            </figure>
+          </div>
+
+          <div class="page-nav page-nav--spread">
+            <button type="button" class="nav-btn nav-btn--ghost" data-go="2">Back</button>
+            <button type="button" class="nav-btn" data-go="4">Next</button>
+          </div>
+        </section>
+
+        <!-- ==================== PAGE 4: CLOSING KEEPSAKE ==================== -->
+        <section class="page" id="page-4" data-page="4" aria-label="Closing Note" hidden>
+          <div class="cherry cherry--top-right" aria-hidden="true">
+            <svg viewBox="0 0 120 120" class="cherry-svg">
+              <use href="#cherry-bow-motif" />
+            </svg>
+          </div>
+          <div class="cherry cherry--bottom-left" aria-hidden="true">
+            <svg viewBox="0 0 120 120" class="cherry-svg cherry-svg--flipped">
+              <use href="#cherry-bow-motif" />
+            </svg>
+          </div>
+
+          <div class="finale-box">
+            <div class="finale-seal" aria-hidden="true">
+              <svg viewBox="0 0 100 96" class="wax-seal-svg">
+                <path
+                  d="M50,88 C47,88 11,64 7,36 C4,17 18,5 34,7 C43,8 48,14 50,19 C52,14 57,8 66,7 C82,5 96,17 93,36 C89,64 53,88 50,88 Z"
+                  fill="url(#waxOuter)" stroke="#a45d68" stroke-width="1.2" />
+                <path
+                  d="M50,79 C46,79 18,59 15,36 C13,22 23,13 35,15 C42,16 47,21 50,26 C53,21 58,16 65,15 C77,13 87,22 85,36 C82,59 54,79 50,79 Z"
+                  fill="url(#waxInner)" stroke="#f5c9cf" stroke-width="1.2" opacity="0.9" />
+                <path d="M55,31 A14,14 0 1,0 55,57 A11,11 0 1,1 55,31 Z" fill="url(#moonGold)" />
+              </svg>
+            </div>
+            <h2 class="finale-title">Forever &amp; Always</h2>
+            <p class="finale-sub">
+              I love you so much Bbyyy.&mdash; thank you for filling every ordinary day with magic.
+            </p>
+            <div class="finale-actions">
+              <button type="button" class="finale-pill" id="replay-btn">
+                Close &amp; Seal Envelope
+              </button>
+            </div>
+          </div>
+
+          <div class="page-nav page-nav--spread">
+            <button type="button" class="nav-btn nav-btn--ghost" data-go="3">Back</button>
+            <span class="nav-spacer"></span>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- Shared Reusable SVG Symbols -->
+  <svg width="0" height="0" style="position: absolute; pointer-events: none;" aria-hidden="true">
+    <defs>
+      <radialGradient id="cherryGradLeft" cx="35%" cy="30%" r="70%">
+        <stop offset="0%" stop-color="#d63646" />
+        <stop offset="45%" stop-color="#9e0e1e" />
+        <stop offset="100%" stop-color="#4e040c" />
+      </radialGradient>
+      <radialGradient id="cherryGradRight" cx="35%" cy="30%" r="70%">
+        <stop offset="0%" stop-color="#cf2f3f" />
+        <stop offset="50%" stop-color="#8d0b1a" />
+        <stop offset="100%" stop-color="#430309" />
+      </radialGradient>
+      <symbol id="cherry-bow-motif" viewBox="0 0 120 120">
+        <!-- Curved cherry stems -->
+        <path d="M 62,25 C 52,44 43,66 42,84" fill="none" stroke="#6b101d" stroke-width="2.4" stroke-linecap="round" />
+        <path d="M 64,25 C 72,44 79,60 80,76" fill="none" stroke="#6b101d" stroke-width="2.4" stroke-linecap="round" />
+        <!-- Delicate ribbon bow at stem top -->
+        <g fill="none" stroke="#851120" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M 62,24 C 46,12 32,20 42,30 C 48,34 57,28 62,24 Z" fill="#a81c2e" fill-opacity="0.16" />
+          <path d="M 64,24 C 80,12 94,20 84,30 C 78,34 69,28 64,24 Z" fill="#a81c2e" fill-opacity="0.16" />
+          <path d="M 61,26 C 53,36 47,44 38,50" />
+          <path d="M 65,26 C 74,36 82,42 92,46" />
+          <circle cx="63" cy="24" r="3.2" fill="#851120" />
+        </g>
+        <!-- Left Cherry -->
+        <g transform="translate(40, 88)">
+          <path d="M -15,-4 C -16,-14 -5,-18 0,-13 C 5,-18 16,-14 15,-4 C 15,8 7,16 0,15 C -7,16 -15,8 -15,-4 Z"
+            fill="url(#cherryGradLeft)" />
+          <ellipse cx="-6" cy="-6" rx="3.2" ry="5.5" transform="rotate(-22 -6 -6)" fill="#ffffff" opacity="0.42" />
+          <circle cx="-3" cy="2" r="1.4" fill="#ffffff" opacity="0.3" />
+        </g>
+        <!-- Right Cherry -->
+        <g transform="translate(80, 79)">
+          <path d="M -15,-4 C -16,-14 -5,-18 0,-13 C 5,-18 16,-14 15,-4 C 15,8 7,16 0,15 C -7,16 -15,8 -15,-4 Z"
+            fill="url(#cherryGradRight)" />
+          <ellipse cx="-6" cy="-6" rx="3.2" ry="5.2" transform="rotate(-20 -6 -6)" fill="#ffffff" opacity="0.38" />
+          <circle cx="-3" cy="2" r="1.4" fill="#ffffff" opacity="0.28" />
+        </g>
+      </symbol>
+    </defs>
+  </svg>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
